@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/modul.js": { "maxDuration": 60 }
+  }
+}
